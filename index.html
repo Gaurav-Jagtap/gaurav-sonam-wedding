@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f1e7">
+<title>Gaurav & Sonam | Wedding Invitation</title>
+<style>
+:root{--cream:#f8f3e9;--paper:#fffdf8;--gold:#b18a4a;--deep:#49372d;--muted:#796b5d;--line:#e8dcc8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--deep);font-family:Georgia,'Times New Roman',serif}
+button,input,select,textarea{font:inherit}
+a{color:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;padding:28px 18px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fffdf8 0,#f8f0e2 62%,#eee1cc 100%)}
+.hero:before,.hero:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #c6a66a66;border-radius:50%;top:-130px}
+.hero:before{left:-100px}.hero:after{right:-100px;top:auto;bottom:-145px}
+.frame{width:min(100%,680px);border:1px solid #c6a66a;padding:12px;position:relative;text-align:center;background:#fffdf899;box-shadow:0 18px 55px #654c2512}
+.frame:before{content:"";position:absolute;inset:6px;border:1px solid #c6a66a66;pointer-events:none}
+.hero-inner{padding:55px 20px 48px;position:relative}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+.flourish{font-size:28px;color:var(--gold);margin:18px 0}
+h1{font-weight:400;font-size:clamp(42px,9vw,68px);line-height:1.05;margin:12px 0;color:#876438}
+.amp{font-style:italic;font-size:32px;color:var(--gold);margin:4px}
+.subtitle{font-size:17px;line-height:1.7;color:var(--muted);max-width:440px;margin:22px auto}
+.date{font:600 14px Arial,sans-serif;letter-spacing:3px;color:#765a35;margin-top:28px}
+.pill{display:inline-block;border:1px solid var(--gold);padding:12px 22px;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#765a35;margin:8px 5px;transition:.2s}
+.pill:hover{background:#b18a4a;color:white}
+section{padding:70px 18px}
+.section-inner{max-width:850px;margin:auto;text-align:center}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+h2{font-size:clamp(30px,6vw,42px);font-weight:400;margin:12px 0 16px}
+.lead{font-size:16px;line-height:1.8;color:var(--muted);max-width:620px;margin:0 auto}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.count{background:var(--paper);border:1px solid var(--line);min-width:88px;padding:17px 12px}
+.count strong{display:block;font-size:30px;font-weight:400;color:#89683d}
+.count span{font:10px Arial,sans-serif;letter-spacing:2px;color:var(--muted)}
+.events{background:#fffdf8}
+.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.event{border:1px solid var(--line);padding:25px 16px;background:#fff}
+.event .symbol{font-size:25px;color:var(--gold)}
+.event h3{font-weight:400;font-size:23px;margin:10px 0}
+.event p{font:13px/1.7 Arial,sans-serif;color:var(--muted);margin:5px 0}
+.note{font:12px Arial,sans-serif;color:#988775;margin-top:18px}
+.venue-card{max-width:620px;margin:28px auto 0;background:var(--paper);border:1px solid var(--line);padding:30px 20px}
+.venue-card h3{font-size:27px;font-weight:400;margin:10px 0}
+.rsvp{background:#efe5d4}
+form{max-width:480px;margin:28px auto 0;text-align:left}
+label{display:block;font:12px Arial,sans-serif;letter-spacing:1px;color:#725d47;margin:15px 0 7px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d9c9ae;background:#fffdf8;color:var(--deep);border-radius:0}
+.submit{width:100%;border:0;background:#876438;color:white;padding:15px;margin-top:20px;font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer}
+footer{text-align:center;padding:38px 18px;background:#49372d;color:#f8f0e2}
+footer .names{font-size:29px;color:#e5c994;margin:10px}
+footer p{font:11px Arial,sans-serif;letter-spacing:1px;color:#d5c5ad}
+@media(max-width:520px){.event-grid{grid-template-columns:1fr}.hero-inner{padding:45px 12px}.count{min-width:72px}.count strong{font-size:25px}section{padding:58px 17px}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+  <div class="frame"><div class="hero-inner">
+    <div class="eyebrow">Together with our families</div>
+    <div class="flourish">✦ ❀ ✦</div>
+    <p class="subtitle">With hearts full of joy, we invite you to celebrate the beginning of our forever.</p>
+    <h1>Gaurav Jagtap</h1><div class="amp">&</div><h1>Sonam Baheti</h1>
+    <div class="flourish">❧</div>
+    <div class="eyebrow">Are getting married</div>
+    <div class="date">WEDNESDAY · 24 FEBRUARY 2027</div>
+    <p class="subtitle">Your presence and blessings will make our day even more special.</p>
+    <a class="pill" href="#details">Wedding details</a>
+    <a class="pill" href="#rsvp">RSVP</a>
+  </div></div>
+</header>
+
+<section id="countdown">
+  <div class="section-inner">
+    <div class="kicker">The celebration begins in</div><h2>Counting down to forever</h2>
+    <div class="countdown">
+      <div class="count"><strong id="days">--</strong><span>DAYS</span></div>
+      <div class="count"><strong id="hours">--</strong><span>HOURS</span></div>
+      <div class="count"><strong id="minutes">--</strong><span>MINUTES</span></div>
+      <div class="count"><strong id="seconds">--</strong><span>SECONDS</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="events" id="details">
+  <div class="section-inner">
+    <div class="kicker">Save the date</div><h2>Wedding celebration</h2>
+    <p class="lead">We look forward to celebrating this beautiful occasion with you. Ceremony-wise timings and additional event details will be shared soon.</p>
+    <div class="event-grid">
+      <div class="event"><div class="symbol">❀</div><h3>Haldi</h3><p>Date & time to be announced</p></div>
+      <div class="event"><div class="symbol">✿</div><h3>Mehendi</h3><p>Date & time to be announced</p></div>
+      <div class="event"><div class="symbol">♢</div><h3>Wedding</h3><p>24 February 2027</p><p>Time to be announced</p></div>
+      <div class="event"><div class="symbol">✧</div><h3>Reception</h3><p>Date & time to be announced</p></div>
+    </div>
+    <div class="note">Event schedule can be updated once the timings are confirmed.</div>
+  </div>
+</section>
+
+<section id="venue">
+  <div class="section-inner">
+    <div class="kicker">We would love to see you there</div><h2>Find the venue</h2>
+    <div class="venue-card">
+      <div class="symbol" style="font-size:27px;color:#b18a4a">⌖</div>
+      <h3>Aashirwad Celebrations</h3>
+      <p class="lead">Wardha, Maharashtra</p>
+      <a class="pill" target="_blank" rel="noopener" href="https://maps.google.com/maps?sca_esv=f7f402e29588ca75&amp;mstk=AUtExfAMa-aqudaio1qabqfvJ6RhnWTgmlKuynINOx-wbQ8C0ZL7uYGpxXXJofHC0BFdyv3w3aERmiyPxhhjeVixCbOQv2l9nesRHKB8grEpya0to4wryrtFrfgd-fC4ErCXS7rQYg8HRQaEDwF7y3Po7AsjMeb7K1Y&amp;hl=en&amp;pvq=Cg0vZy8xMWxjbDk0YzU3SiFhc2hyaXdhZCBjcmVhdGlvbnMgd2FyZGhhIGFkZHJlc3OAAQGQAQE&amp;fvr=1&amp;vet=10CAAQoqAOahcKEwj47oqCrc6YAxUAAAAAHQAAAAAQCg..i&amp;cs=1&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=in&amp;sa=X&amp;ftid=0x3bd47f0050cae999:0x48018cf876635ee8">Open in Google Maps ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="rsvp" id="rsvp">
+  <div class="section-inner">
+    <div class="kicker">Kindly reply</div><h2>Will you join us?</h2>
+    <p class="lead">Your reply will help us plan the celebration. RSVP contact details will be enabled once the family WhatsApp number is added.</p>
+    <form id="rsvpForm">
+      <label for="guest">YOUR NAME</label><input id="guest" required placeholder="Enter your name">
+      <label for="attendance">WILL YOU BE ATTENDING?</label>
+      <select id="attendance" required><option value="">Please select</option><option>Joyfully accept</option><option>Regretfully decline</option></select>
+      <label for="people">NUMBER OF GUESTS</label>
+      <select id="people"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select>
+      <label for="message">MESSAGE (OPTIONAL)</label><textarea id="message" rows="3" placeholder="A note for the couple"></textarea>
+      <button class="submit" type="submit">Send RSVP</button>
+    </form>
+    <div class="note" id="rsvpStatus" aria-live="polite">RSVP messaging will be connected to your chosen WhatsApp number.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="eyebrow" style="color:#d9bd8c">With love</div>
+  <div class="names">Gaurav & Sonam</div>
+  <p>24 · 02 · 2027</p>
+  <p>WE CAN'T WAIT TO CELEBRATE WITH YOU</p>
+</footer>
+<script>
+// Countdown uses the wedding date and local device time.
+const weddingDate = new Date('2027-02-24T00:00:00');
+function updateCountdown(){
+  const diff = Math.max(0, weddingDate.getTime() - Date.now());
+  const values = {
+    days: Math.floor(diff/86400000),
+    hours: Math.floor(diff%86400000/3600000),
+    minutes: Math.floor(diff%3600000/60000),
+    seconds: Math.floor(diff%60000/1000)
+  };
+  Object.entries(values).forEach(([id,value])=>document.getElementById(id).textContent=String(value).padStart(2,'0'));
+}
+updateCountdown(); setInterval(updateCountdown,1000);
+
+// Add the family's WhatsApp number with country code, without + or spaces.
+// Example format for India: 91XXXXXXXXXX
+const RSVP_WHATSAPP_NUMBER = '';
+document.getElementById('rsvpForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!RSVP_WHATSAPP_NUMBER){
+    document.getElementById('rsvpStatus').textContent='The invitation is ready, but the family WhatsApp number must be added to activate RSVP sending.';
+    return;
+  }
+  const name=document.getElementById('guest').value.trim();
+  const attendance=document.getElementById('attendance').value;
+  const people=document.getElementById('people').value;
+  const message=document.getElementById('message').value.trim();
+  const text=`Wedding RSVP — Gaurav & Sonam, 24 February 2027\nName: ${name}\nAttendance: ${attendance}\nGuests: ${people}\nMessage: ${message || 'None'}`;
+  window.open(`https://wa.me/${RSVP_WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`,'_blank','noopener');
+});
+</script>
+</body>
+</html>
